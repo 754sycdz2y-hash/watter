@@ -24,6 +24,14 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "make-interfaces-feel-better": {
+      "commit": "e692f3aae73cc36bbc0575b0c2492be0eea42824",
+      "computedHash": "59fae6e68350a61031048ec68eb503e790a9ebf39fb5ac9508092b75e22c94f6",
+      "installMode": "copy",
+      "skillPath": "skills/make-interfaces-feel-better/SKILL.md",
+      "source": "jakubkrehel/make-interfaces-feel-better",
+      "sourceType": "github"
+    },
     "media-use": {
       "commit": "f2bb82f406e30f74bb3c27c8ccd3cbf57d8093a7",
       "computedHash": "8525a6f61c90cc9d664698221348e2fbdf74dfc158f6c51bf4cc05a2326f2731",
@@ -46,6 +54,14 @@
       "installMode": "copy",
       "skillPath": "skills/style-sampling/SKILL.md",
       "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "installMode": "copy",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     }
   },
